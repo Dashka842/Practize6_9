@@ -41,9 +41,7 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun Greeting(modifier: Modifier = Modifier) {
     Column {
-        ContactColumnLeft()
-        ContactCardsList()
-        ContactCardWithNil()
+        WaterTracker()
     }
 }
 
